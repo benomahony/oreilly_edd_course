@@ -10,7 +10,8 @@ evals and runtime guardrails.
 ## Setup
 
 ```bash
-export GOOGLE_API_KEY=...
+export OPENAI_BASE_URL=...  # any OpenAI-compatible endpoint, e.g. AgentWorks inference
+export OPENAI_API_KEY=...
 uv run logfire auth && uv run logfire projects new   # optional: traces + online evals in your own Logfire
 ```
 

@@ -43,7 +43,7 @@ from pydantic_evals.online_capability import OnlineEvaluation
 from oreilly_edd_course.lexicons import StatusUpdate, TodoVerb, VagueOwner
 from oreilly_edd_course.models import MeetingTodos, Todo
 
-JUDGE_MODEL = "google:gemini-2.5-pro"
+JUDGE_MODEL = "openai:gpt-6-luna"
 
 TRANSCRIPTS = Path(__file__).parent / "transcripts"
 

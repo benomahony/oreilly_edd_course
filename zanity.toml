@@ -1,0 +1,5 @@
+#:schema https://raw.githubusercontent.com/benomahony/zanity/main/zanity.schema.json
+
+# Capabilities are generated at runtime by the improver agent (CapabilityCreation)
+# and loaded by class name from manifest.json.
+exclude = ["src/oreilly_edd_course/capabilities/"]

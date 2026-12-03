@@ -24,8 +24,8 @@ def run(
     ] = False,
 ) -> None:
     """Run the evals and the improvement loop against the current agent."""
-    if not os.environ.get("GOOGLE_API_KEY"):
-        raise typer.BadParameter("Set GOOGLE_API_KEY first.")
+    if not os.environ.get("OPENAI_API_KEY"):
+        raise typer.BadParameter("Set OPENAI_API_KEY first.")
     # Imported here: example.py builds its agents at import time, so check the key first.
     from oreilly_edd_course.example import main
     from oreilly_edd_course.telemetry import init_telemetry
@@ -49,8 +49,8 @@ def obs() -> None:
 @app.command()
 def web() -> None:
     """Run the agent as a web frontend."""
-    if not os.environ.get("GOOGLE_API_KEY"):
-        raise typer.BadParameter("Set GOOGLE_API_KEY first.")
+    if not os.environ.get("OPENAI_API_KEY"):
+        raise typer.BadParameter("Set OPENAI_API_KEY first.")
     # Imported here: example.py builds its agents at import time, so check the key first.
     from oreilly_edd_course.example import extractor_agent
     from oreilly_edd_course.telemetry import init_telemetry

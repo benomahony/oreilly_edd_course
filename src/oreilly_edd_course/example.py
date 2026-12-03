@@ -31,6 +31,7 @@ from pydantic import BaseModel, Field
 from pydantic_ai import Agent
 from lexguard import Injection
 from lexguard.integrations.guardrails.pydantic_ai import lexguard_guard
+from pydantic_ai.models import KnownModelName
 from pydantic_ai_harness.capability_creation import CapabilityCreation
 from pydantic_ai_harness.guardrails import (
     GuardrailResult,
@@ -44,7 +45,8 @@ from oreilly_edd_course.evals import NEVER_IN_OUTPUT, dataset, online_evals
 from oreilly_edd_course.models import MeetingTodos
 from oreilly_edd_course.telemetry import init_telemetry
 
-MODEL = "google:gemini-3.8-flash"
+MODEL: KnownModelName = "openai:gpt-6-luna"
+
 
 HERE = Path(__file__).parent
 MAX_ITERATIONS = 3
@@ -195,6 +197,7 @@ improver = Agent(
     output_type=PromptChange,
     instructions=IMPROVER_INSTRUCTIONS,
     capabilities=[capability_authoring],
+    model_settings={"max_tokens": 16384},
 )
 
 

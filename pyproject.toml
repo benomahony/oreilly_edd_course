@@ -7,12 +7,12 @@ authors = [{ name = "benomahony", email = "ben.omahony@thoughtworks.com" }]
 requires-python = ">=3.12"
 dependencies = [
     "pydantic>=2.12.5",
-    "pydantic-ai>=2.50.0",
-    "pydantic-evals>=2.50.0",
+    "pydantic-ai>=2.61.0",
+    "pydantic-evals>=2.61.0",
     "typer>=0.21.1",
     "pydantic-ai-harness>=0.35.0",
     "lexguard[pydantic-ai-harness,pydantic-evals]>=0.1.22",
-    "pydantic-ai-slim[typesafe]>=2.50.0",
+    "pydantic-ai-slim[typesafe]>=2.61.0",
     "logfire>=5.1.1",
     "uvicorn>=0.54.0",
 ]
